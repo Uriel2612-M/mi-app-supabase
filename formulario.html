@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de estudiantes</title>
+</head>
+<body>
+    <h2>Registrar Estudiante</h2>
+    <form id="estudianteForm">
+        <input type="number" id="id" placeholder="Matrícula" required>
+        <input type="text" id="nombre" placeholder="Nombre Completo" required>
+        <input type="text" id="carrera" placeholder="Carrera" required>
+        <button type="submit">Guardar en Supabase</button>
+    </form>
+
+    <div id="mensaje"></div>
+
+    <script type="module" src="index.js"></script>
+</body>
+</html>
